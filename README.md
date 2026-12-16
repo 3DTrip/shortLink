@@ -11,8 +11,6 @@
 ![Tailwind](https://img.shields.io/badge/Tailwind-CSS-ffe600?style=for-the-badge&logo=tailwindcss&logoColor=black&labelColor=0b0b10)
 ![License](https://img.shields.io/badge/license-MIT-f4f4f0?style=for-the-badge&labelColor=0b0b10)
 
-<img src="docs/index.png" alt="Главная страница ShortLink" width="780">
-
 </div>
 
 ---
